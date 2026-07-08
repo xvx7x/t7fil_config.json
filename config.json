@@ -1,0 +1,9 @@
+{
+  "is_active": true,
+  "current_version": "2.0",
+  "min_version": "2.0",
+  "kill_switch": false,
+  "kill_message": "🚨 تم إيقاف هذه النسخة مؤقتاً من قبل المطور. يرجى التواصل للمتابعة.",
+  "update_available": false,
+  "update_message": "🔥 يوجد تحديث جديد للبرنامج! تواصل مع المطور لتنزيله الآن."
+}
